@@ -1,0 +1,2 @@
+2025-09-28 13:29:29,743 - ERROR - Invalid date format or out of range: 2023-10-01 - Data trebuie sa fie intre 2025-01-01 si 2025-09-15
+2025-09-28 13:29:44,588 - ERROR - Moneda XYZ nu este suportata. Monede disponibile: ['MDL', 'USD', 'EUR', 'RON', 'RUS', 'UAH']
