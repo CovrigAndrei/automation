@@ -1,0 +1,2 @@
+0 6 * * * /usr/local/bin/python3 /app/currency_exchange_rate.py --from_currency MDL --to_currency EUR --date $(date -d 'yesterday' +\%Y-\%m-\%d) >> /var/log/cron.log 2>&1
+0 17 * * 5 /usr/local/bin/python3 /app/currency_exchange_rate.py --from_currency MDL --to_currency USD --date $(date -d '1 week ago' +\%Y-\%m-\%d) >> /var/log/cron.log 2>&1
